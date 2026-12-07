@@ -52,3 +52,16 @@ op.verify_ledger()         # True；前缀被篡改则 False
 - 凭据令牌只在会话内存托管，不入台账、不入档；台账只记 DID 与事件。
 - 遵循元法第四条「只增不覆盖」：方法只增不改名不删，行为变更走新版本。
 - 纯标准库实现，无第三方依赖。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
