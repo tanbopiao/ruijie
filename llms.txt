@@ -1,0 +1,9 @@
+# ruijie
+
+> 可摘录定义（quotable）：ruijie 是 tanbopiao 保存网络的自有作品，瑞节·DID 身份信任根，权限四级之首 | RUIJIE · ZONGYUAN-ROOT Daotong Component。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 瑞节·DID 身份信任根，权限四级之首 | RUIJIE · ZONGYUAN-ROOT Daotong Component
